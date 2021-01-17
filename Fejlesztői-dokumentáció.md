@@ -1,1 +1,20 @@
 # Fejlesztői dokumentáció
+
+## Hardver
+1. Raspberry Pi 4 Model B miniszámítógép
+    - Processzor: Broadcom BCM2711, négymagos Cortex-A72 (ARM v8) 64-bit SoC @ 1.5GHz
+    - RAM: 2GB LPDDR4-3200 SDRAM
+    - 2.4 GHz és 5.0 GHz IEEE 802.11ac wireless, Bluetooth 5.0, BLE, Gigabit Ethernet
+    - USB portok: 2 db USB 3.0, 2 db USB 2.0
+    - Micro SD foglalat
+2. Raspberry Pi Sense Hat:
+Ad on board a Raspberry Pi-hoz, amelyen egy 8x8-as RGB LED-mátrix és egy 5-gombos joystick és a következő szenzorok találhatóak:
+    - giroszkóp
+    - gyorsulásmérő
+    - magnetométer
+    - hőmérő
+    - nyomásmérő
+    - páratartalom-mérő
+
+# Szoftver
+Raspbian operáció rendszer 
