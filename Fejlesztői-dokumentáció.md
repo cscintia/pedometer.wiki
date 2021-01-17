@@ -65,6 +65,11 @@ OFFSET_LEFT, OFFSET_STOP, NUMS
 
 A program inicializációs részében inicializálja a Sense HAT-et, alaphelyzetbe állítja a kijelzőt, létrehozza az üres sessions listát, ami a sessionöket fogja tárolni, valamint létrehoz és elindít három különböző szálat (thread), amelyek a program egyes állapotaiban a kijelzőt fogják vezérelni, úgy, hogy a főprogram zavartalanul tudjon futni tovább. Végül pedig létrehozza az adatbázis kapcsolatot arra a célra, hogy később adatokat tudjon beszúrni az adatbázisba.
 
-Az inicializációs rész után a főprogram végtelen ciklus része következik, amiben a szükséges inputokat kéri be a program a felhasználótól, valamint gyűjti be az adatokat a gyorsulásmérőtől. A végtelen cikluson belül a működést egy három állapotú állapotgép határozza meg. Induláskor az állapotgép a 0-ás állapotból indul. Ez az állapot arra szolgál, hogy a program bekérje a felhasználó testtömegét, aminek a default értéke a 70. Emiatt indulás után a 70-es szám villog a kijelzőn. Ebben az állapotban a program figyeli a joystickot, és a mozgatásnak megfelelően növeli illetve csökkenti az értéket 1 és 99 között. A Joystick egyenes benyomása esetén átlép az állapotgép a következő állapotba. 
+Az inicializációs rész után a főprogram végtelen ciklus része következik, amiben a szükséges inputokat kéri be a program a felhasználótól, valamint gyűjti be az adatokat a gyorsulásmérőtől. A végtelen cikluson belül a működést egy három állapotú állapotgép határozza meg. 
 
+Induláskor az állapotgép a 0-ás állapotból indul. Ez az állapot arra szolgál, hogy a program bekérje a felhasználó testtömegét, aminek a default értéke a 70. Emiatt indulás után a 70-es szám villog a kijelzőn. Ebben az állapotban a program figyeli a joystickot, és a mozgatásnak megfelelően növeli illetve csökkenti az értéket 1 és 99 között. A Joystick egyenes benyomása esetén átlép az állapotgép a következő állapotba. 
+
+Az 1-es állapotban történik meg az elkövetkezendő session típusának a bekérése. Alapértelmezett a W típus, emiatt ez a karakter villog a kijelzőn. Ebben az állapotban is figyeli a program a joystick állapotát és így állítható át a session J illetve R típusúra. A Joystick egyenes benyomása esetén létrehozza a program az új sessiont, beállítja a session típusát, a testtömeget és a MET-et, elmenti az indítási időt, majd átlép az állapotgép a következő állapotba. 
+
+A 2-es állapotban 
 
