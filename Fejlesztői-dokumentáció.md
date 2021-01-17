@@ -1,4 +1,4 @@
-# Fejlesztőkörnyezet
+# A rendszer komponensei
 ## Hardver
 1. Raspberry Pi 4 Model B miniszámítógép
     - Processzor: Broadcom BCM2711, négymagos Cortex-A72 (ARM v8) 64-bit SoC @ 1.5GHz
