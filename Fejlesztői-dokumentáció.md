@@ -71,5 +71,5 @@ Induláskor az állapotgép a 0-ás állapotból indul. Ez az állapot arra szol
 
 Az 1-es állapotban történik meg az elkövetkezendő session típusának a bekérése. Alapértelmezett a W típus, emiatt ez a karakter villog a kijelzőn. Ebben az állapotban is figyeli a program a joystick állapotát és így állítható át a session J illetve R típusúra. A Joystick egyenes benyomása esetén létrehozza a program az új sessiont, beállítja a session típusát, a testtömeget és a MET-et, elmenti az indítási időt, majd átlép az állapotgép a következő állapotba. 
 
-A 2-es állapotban 
+A 2-es állapotban folyamatban van az aktuális session (ezt egy villogó piros pont jelzi a kijelzőn), ami azt jelenti, hogy folyamatosan lekérdezi a program a gyorsulásmérő adatait és menti el SamplePoint példányokba. Ha ebben az állapotban nyomja be a felhasználó egyenesen a joysticket, akkor az aktuális session véget ér. Itt hajtódnak végre a kalória kiszámításához szükséges számítások és itt kerülnek feltöltésre az adatok az adatbázisba. Miután ezek a feladatok végrehajtódtak újra az 1-es állapotba kerülünk, ahol a felhasználó megadhatja újra következő elindítani kívánt session típusát.
 
