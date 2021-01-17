@@ -7,7 +7,7 @@
     - USB portok: 2 db USB 3.0, 2 db USB 2.0
     - Micro SD foglalat
 2. Raspberry Pi Sense Hat:
-Ad on board a Raspberry Pi-hoz, amelyen egy 8x8-as RGB LED-mátrix, egy 5-gombos joystic, valamint a következő szenzorok találhatóak:
+Ad on board a Raspberry Pi-hoz, amelyen egy 8x8-as RGB LED-mátrix, egy 5-gombos joystick, valamint a következő szenzorok találhatóak:
     - giroszkóp
     - gyorsulásmérő
     - magnetométer
