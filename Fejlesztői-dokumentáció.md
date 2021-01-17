@@ -33,9 +33,27 @@ Az operációs rendszer telepítésén felül szükséges telepíteni a követke
  - mariaDB (mySQL-fork) adatbázisszerver
  - phpmyadmin: az adatbázis adminisztrálásához
 
-### Pedometer program
-#### Felhasznált programozási nyelv
+# Pedometer program
+## Felhasznált programozási nyelv
 Python 3, PHP, SQL
 
-#### Forráskód dokumentáció
+## Forráskód dokumentáció
+Az MVC (Model-View-Controller) architektúrát követve a program három részből áll:
+- Controller: Python program valósítja meg, ami gyűjti az adatokat.
+- Model: A mariaDB adatbázis valósítja meg.
+- View: A PHP weboldal valósítja meg.
+
+### Adatbázis
+Az adatbázis szerkezetét a program futtatása előtt kell létrehozni a create_database_pedometer.sql  szkript lefuttatásával például a phpmyadminon keresztül. A szkript létrehozza a pedometer nevű adatbázist, valamint a WalkingSession táblát, amely a következő attribútumokat tartalmazza:
+- id: a Session azonosítója, az adatbázis inkrementálja az értékét
+- Type: a session típusa. Háromféle értéke lehet: W mint walking, J mint jogging és R mint running.
+- Mean: a mért gyorsulási értékek átlaga.
+- StartTime: a session kezdeti ideje. Típusa DATATIME.
+- StopTime: a session végideje. Típusa DATATIME.
+- Duration: a session időtartama, a StartTime és StopTime között eltelt idő másodpercben megadva.
+- CountofSteps: a session időtartama alatt megtett lépésszám.
+- MET (Metabolic Equivalent of Task): metabolikus ekvivalens
+- Weight: felhasználó testtömege
+- Calories: a session alatt elégetett kalóriamennyiség (kcal).
+
 
