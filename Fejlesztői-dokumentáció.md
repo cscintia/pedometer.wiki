@@ -29,7 +29,7 @@ Kernel: 5.4.83
 Az operációs rendszer telepítésén felül szükséges telepíteni a következőket:
  - Python 3 és a következő modulok: (sense-hat, mysql.connector, scipy, numpy)
  - Apache2 webszerver (php és mysql modul)
- - PHP (mysql modul)
+ - PHP parancsértelmező (mysql modul)
  - mariaDB (mySQL-fork) adatbázisszerver
  - phpmyadmin: az adatbázis adminisztrálásához
 
