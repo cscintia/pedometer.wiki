@@ -33,9 +33,9 @@ Az operációs rendszer telepítésén felül szükséges telepíteni a követke
  - mariaDB (mySQL-fork) adatbázisszerver
  - phpmyadmin: az adatbázis adminisztrálásához
 
-
-### Felhasznált programozási nyelv
+### Pedometer program
+#### Felhasznált programozási nyelv
 Python 3, PHP, SQL
 
-## Forráskód dokumentáció
+#### Forráskód dokumentáció
 
