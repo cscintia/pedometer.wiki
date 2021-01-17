@@ -63,4 +63,8 @@ A SamplePoint osztály tárolja az akcelerométertől mintavételenként lekért
 A show_digit és a show_number globális függvények azt a célt szolgálják, hogy két számjegyű számjegy is megjelenhessen a LED-mátrix kijelzőn. Ezeknek a függvények a működéséhez szükséges továbbá az alábbi globális változók:
 OFFSET_LEFT, OFFSET_STOP, NUMS
 
-A program inicializációs részében a 
+A program inicializációs részében inicializálja a Sense HAT-et, alaphelyzetbe állítja a kijelzőt, létrehozza az üres sessions listát, ami a sessionöket fogja tárolni, valamint létrehoz és elindít három különböző szálat (thread), amelyek a program egyes állapotaiban a kijelzőt fogják vezérelni, úgy, hogy a főprogram zavartalanul tudjon futni tovább.
+
+Az inicializációs rész után a főprogram végtelen ciklus része következik, amiben a szükséges inputokat kéri be a program a felhasználótól, valamint gyűjti be az adatokat a gyorsulásmérőtől. A végtelen cikluson belül a működést egy három állapotú állapotgép határozza meg. 
+
+
