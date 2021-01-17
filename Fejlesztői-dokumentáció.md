@@ -24,11 +24,15 @@ Ad on board a Raspberry Pi-hoz, amely a 40 pines GPIO porthoz van csatlakoztatva
 ### Operációs rendszer
 Raspbian: Linux disztribúció, mely az microSD-kártyán található meg.
 
-Kernel: 
+Kernel: 5.4.83
 ### Szükséges programok
 Az operációs rendszer telepítésén felül szükséges telepíteni a következőket:
  - Python 3
- - Python 3 modulok
+ - Python 3 modulok:
+        - sense-hat
+        - mysql.connector
+        - scipy
+        - numpy
  - Apache2 webszerver
  - PHP
  - mariaDB (mySQL-fork) adatbázisszerver
