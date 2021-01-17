@@ -56,4 +56,11 @@ Az adatbázis szerkezetét a program futtatása előtt kell létrehozni a create
 - Weight: felhasználó testtömege
 - Calories: a session alatt elégetett kalóriamennyiség (kcal).
 
+### Controller
+A fent ismertett adatbázisban található WalkingSession táblának megfelelően létezik egy WalkingSession osztály, annyival kiegészítve, hogy a WalkingSession osztálynak vannak még SamplePoints, minPeakHeight és peaks tagjai, amelyek csak a program számításai során hasznosulnak, a felhasználók számára értékeik nem relevánsak. A SamplePoints egy olyan lista, ami a SamplePoint osztály példányait tárolja, a peaks egy olyan lista, amely a csúcsok indexeit tárolja, a minPeakHeight az a minimális magasság, amitől valamit csúcsnak tekintünk.
+A SamplePoint osztály tárolja az akcelerométertől mintavételenként lekért adatokat, így az x koordinátán történt gyorsulásvektor értékét szorozva 9,8-cal, az y koordinátán történt gyorsulásvektor értékét szorozva 9,8-cal és az z koordinátán történt gyorsulásvektor értékét szorozva 9,8-cal. A mag az elmozdulásvektor hossza. A magnoG az elmozdulásvektor hossza - gravitáció.
 
+A show_digit és a show_number globális függvények azt a célt szolgálják, hogy két számjegyű számjegy is megjelenhessen a LED-mátrix kijelzőn. Ezeknek a függvények a működéséhez szükséges továbbá az alábbi globális változók:
+OFFSET_LEFT, OFFSET_STOP, NUMS
+
+A program inicializációs részében a 
