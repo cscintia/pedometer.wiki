@@ -6,6 +6,11 @@
     - 2.4 GHz és 5.0 GHz IEEE 802.11ac wireless, Bluetooth 5.0, BLE, Gigabit Ethernet
     - USB portok: 2 db USB 3.0, 2 db USB 2.0
     - Micro SD foglalat
+    - Raspberry Pi standard 40 pines GPIO port
+    - HDMI csatlakozó
+    - 5V tápfeszültség USB-C csatlakozón keresztül (minimum 3A)
+
+
 2. Raspberry Pi Sense Hat:
 Ad on board a Raspberry Pi-hoz, amelyen egy 8x8-as RGB LED-mátrix, egy 5-gombos joystick, valamint a következő szenzorok találhatóak:
     - giroszkóp
