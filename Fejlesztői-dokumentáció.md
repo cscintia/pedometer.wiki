@@ -27,15 +27,11 @@ Raspbian: Linux disztribúció, mely az microSD-kártyán található meg.
 Kernel: 5.4.83
 ### Szükséges programok
 Az operációs rendszer telepítésén felül szükséges telepíteni a következőket:
- - Python 3
- - Python 3 modulok:
-        - sense-hat
-        - mysql.connector
-        - scipy
-        - numpy
- - Apache2 webszerver
- - PHP
+ - Python 3 és a következő modulok: (sense-hat, mysql.connector, scipy, numpy)
+ - Apache2 webszerver (php és mysql modul)
+ - PHP (mysql modul)
  - mariaDB (mySQL-fork) adatbázisszerver
+ - phpmyadmin: az adatbázis adminisztrálásához
 
 
 ### Felhasznált programozási nyelv
