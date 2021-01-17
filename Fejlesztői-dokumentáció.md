@@ -1,7 +1,5 @@
-# Fejlesztői dokumentáció
-
-## Fejlesztőkörnyezet
-### Hardver
+# Fejlesztőkörnyezet
+## Hardver
 1. Raspberry Pi 4 Model B miniszámítógép
     - Processzor: Broadcom BCM2711, négymagos Cortex-A72 (ARM v8) 64-bit SoC @ 1.5GHz
     - RAM: 2GB LPDDR4-3200 SDRAM
@@ -17,5 +15,5 @@ Ad on board a Raspberry Pi-hoz, amelyen egy 8x8-as RGB LED-mátrix és egy 5-gom
     - nyomásmérő
     - páratartalom-mérő
 
-### Szoftver
+## Szoftver
 Raspbian operáció rendszer
