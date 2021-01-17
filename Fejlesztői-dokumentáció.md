@@ -12,7 +12,7 @@
 
 
 2. Raspberry Pi Sense Hat:
-Ad on board a Raspberry Pi-hoz, amelyen egy 8x8-as RGB LED-mátrix, egy 5-gombos joystick, valamint a következő szenzorok találhatóak:
+Ad on board a Raspberry Pi-hoz, amely a 40 pines GPIO porthoz van csatlakoztatva. Része egy 8x8-as RGB LED-mátrix, egy 5-gombos joystick, valamint a következő szenzorok találhatóak rajta:
     - giroszkóp
     - gyorsulásmérő
     - magnetométer
