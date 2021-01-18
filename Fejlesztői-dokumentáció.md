@@ -72,6 +72,16 @@ Induláskor az állapotgép a 0-ás állapotból indul. Ez az állapot arra szol
 Az 1-es állapotban történik meg az elkövetkezendő session típusának a bekérése. Alapértelmezett a W típus, emiatt ez a karakter villog a kijelzőn. Ebben az állapotban is figyeli a program a joystick állapotát és így állítható át a session J illetve R típusúra. A Joystick egyenes benyomása esetén létrehozza a program az új sessiont, beállítja a session típusát, a testtömeget és a MET-et, elmenti az indítási időt, majd átlép az állapotgép a következő állapotba. 
 
 A 2-es állapotban folyamatban van az aktuális session (ezt egy villogó piros pont jelzi a kijelzőn), ami azt jelenti, hogy folyamatosan lekérdezi a program a gyorsulásmérő adatait és menti el SamplePoint példányokba. Ha ebben az állapotban nyomja be a felhasználó egyenesen a joysticket, akkor az aktuális session véget ér. Itt hajtódnak végre a kalória kiszámításához szükséges számítások és itt kerülnek feltöltésre az adatok az adatbázisba. Miután ezek a feladatok végrehajtódtak újra az 1-es állapotba kerülünk, ahol a felhasználó megadhatja újra következő elindítani kívánt session típusát.
+#### A lépések számolásának módja a gyorsulásértékekből
+Az x, y, z gyorsulásvektorokból egy skaláris értéket kapunk a vektor hosszának kiszámításával. Ez az érték a mag. A magok átlagának kiszámítása (mean) után  
+
+A számítás módjának forrása:
+[Counting Steps using Raspberry Pi Sense HAT](https://www.mathworks.com/help/supportpkg/raspberrypi/ref/counting-steps-using-raspberry-pi-sensehat.html)
+
+#### A kalória számolásának módja a lépések számából, az eltelt időből és a testtömegből
+
+A számítás módjának forrása:
+[Metabolic equivalent of task](https://en.wikipedia.org/wiki/Metabolic_equivalent_of_task)
 
 ### PHP Weboldal
 Az adatbázisba feltöltött adatokat egy PHP weboldalon lehet megjeleníteni. A PHP oldalon két gomb található: a Legutolsó aktivitás és az Összes aktivitás. Előbbire kattintva a legutóbbi session alapján jelenik meg egy táblázat, ami a session ID-t, a lépésszámot és a kalóriamennyiséget tartalmazza. Utóbbi gombra kattintva az összes korábbi aktivitás megjelenik a fent említett oszlopokkal.
