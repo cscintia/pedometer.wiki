@@ -61,7 +61,7 @@ A fent ismertett adatbázisban található WalkingSession táblának megfelelőe
 A SamplePoint osztály tárolja az akcelerométertől mintavételenként lekért adatokat, így az x koordinátán történt gyorsulásvektor értékét szorozva 9,8-cal, az y koordinátán történt gyorsulásvektor értékét szorozva 9,8-cal és az z koordinátán történt gyorsulásvektor értékét szorozva 9,8-cal. A mag az elmozdulásvektor hossza. A magnoG az elmozdulásvektor hossza - gravitáció.
 
 A show_digit és a show_number globális függvények azt a célt szolgálják, hogy két számjegyű számjegy is megjelenhessen a LED-mátrix kijelzőn. Ezeknek a függvények a működéséhez szükséges továbbá az alábbi globális változók:
-OFFSET_LEFT, OFFSET_STOP, NUMS
+OFFSET_LEFT, OFFSET_TOP, NUMS
 
 A program inicializációs részében inicializálja a Sense HAT-et, alaphelyzetbe állítja a kijelzőt, létrehozza az üres sessions listát, ami a sessionöket fogja tárolni, valamint létrehoz és elindít három különböző szálat (thread), amelyek a program egyes állapotaiban a kijelzőt fogják vezérelni, úgy, hogy a főprogram zavartalanul tudjon futni tovább. Végül pedig létrehozza az adatbázis kapcsolatot arra a célra, hogy később adatokat tudjon beszúrni az adatbázisba.
 
