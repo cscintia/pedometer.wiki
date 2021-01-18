@@ -73,14 +73,18 @@ Az 1-es állapotban történik meg az elkövetkezendő session típusának a bek
 
 A 2-es állapotban folyamatban van az aktuális session (ezt egy villogó piros pont jelzi a kijelzőn), ami azt jelenti, hogy folyamatosan lekérdezi a program a gyorsulásmérő adatait és menti el SamplePoint példányokba. Ha ebben az állapotban nyomja be a felhasználó egyenesen a joysticket, akkor az aktuális session véget ér. Itt hajtódnak végre a kalória kiszámításához szükséges számítások és itt kerülnek feltöltésre az adatok az adatbázisba. Miután ezek a feladatok végrehajtódtak újra az 1-es állapotba kerülünk, ahol a felhasználó megadhatja újra következő elindítani kívánt session típusát.
 #### A lépések számolásának módja a gyorsulásértékekből
-Az x, y, z gyorsulásvektorokból egy skaláris értéket kapunk a vektor hosszának kiszámításával. Ez az érték a mag. A magok átlagának kiszámítása (mean) után  
+Az x, y, z gyorsulásvektorokból egy skaláris értéket kapunk a vektor hosszának kiszámításával. Ez az érték a mag. A magok átlagának kiszámítása (mean) után a mag értékéből kivonjuk a meant (magNoG), ezzel kiküszöbölve pl. a gravitáció hatását. A kapott értékek közül a legmagasabbakat kiválasztva a csúcsokat kapjuk (peaks lista). Ennek a listának a hosszát véve megkapjuk a lépések számát.   
 
 A számítás módjának forrása:
+
 [Counting Steps using Raspberry Pi Sense HAT](https://www.mathworks.com/help/supportpkg/raspberrypi/ref/counting-steps-using-raspberry-pi-sensehat.html)
 
 #### A kalória számolásának módja a lépések számából, az eltelt időből és a testtömegből
 
+Az 1 MET = 1 kcal / (kg*h) képletnek megfelelően a kalóriák számát úgy számolja a program, hogy az aktuális sessionhöz tartozó met értékét megszorozza a felhasználó által megadott testtömeggel valamint a session hosszával órában.
+
 A számítás módjának forrása:
+
 [Metabolic equivalent of task](https://en.wikipedia.org/wiki/Metabolic_equivalent_of_task)
 
 ### PHP Weboldal
