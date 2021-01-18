@@ -12,7 +12,7 @@ Amikor tart egy sporttevékenység, akkor ezt a kijelzőn egy villogó piros pon
 Ekkor újra olyan állapotba kerülünk, ahol megadhatjuk a következő tevékenység jellegét, és elindíthatunk egy következő sporttevékenységet.
 
 A program által a sporttevékenységekről gyűjtött és számolt adatokat egy webböngészőben megnyitott weboldalon keresztül lehet lekérdezni.
-A weboldal a következő címen érhető el a hardveren található operációs renszerről:
+A weboldal a következő címen érhető el a hardveren található operációs rendszerről:
 
 [http://localhost/index.php](http://localhost/index.php)
 
