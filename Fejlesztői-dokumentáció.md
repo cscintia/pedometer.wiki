@@ -73,3 +73,5 @@ Az 1-es állapotban történik meg az elkövetkezendő session típusának a bek
 
 A 2-es állapotban folyamatban van az aktuális session (ezt egy villogó piros pont jelzi a kijelzőn), ami azt jelenti, hogy folyamatosan lekérdezi a program a gyorsulásmérő adatait és menti el SamplePoint példányokba. Ha ebben az állapotban nyomja be a felhasználó egyenesen a joysticket, akkor az aktuális session véget ér. Itt hajtódnak végre a kalória kiszámításához szükséges számítások és itt kerülnek feltöltésre az adatok az adatbázisba. Miután ezek a feladatok végrehajtódtak újra az 1-es állapotba kerülünk, ahol a felhasználó megadhatja újra következő elindítani kívánt session típusát.
 
+### PHP Weboldal
+Az adatbázisba feltöltött adatokat egy PHP weboldalon lehet megjeleníteni. A PHP oldalon két gomb található: a Legutolsó aktivitás és az Összes aktivitás. Előbbire kattintva a legutóbbi session alapján jelenik meg egy táblázat, ami a session ID-t, a lépésszámot és a kalóriamennyiséget tartalmazza. Utóbbi gombra kattintva az összes korábbi aktivitás megjelenik a fent említett oszlopokkal.
